@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Recommender AI",
+  "description": "An intelligent movie recommendation system that uses simulated KNN and SVM algorithms to suggest Indian and Hollywood films. Browse movies and discover new favorites based on your selections.",
+  "requestFramePermissions": []
+}
